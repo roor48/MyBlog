@@ -1,4 +1,4 @@
-package study.min.myblog.global;
+package study.min.myblog.global.controller;
 
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.GetMapping;
