@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: MyBlog
+
+  datasource:
+    driver-class-name: org.mariadb.jdbc.Driver
+    url: ENC(wLSmFBEGZiE2RlamlbgkACQjSueOeShyTp0aFUnHlyz0eDc/hTbHKMMBVqKEBpjA)
+    username: ENC(EiGzx2SiW43Vdmf0yCBGIg==)
+    password: ENC(8ubWIQf8g99y40RE4lhp6A==)
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
