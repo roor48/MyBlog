@@ -2,6 +2,9 @@ spring:
   application:
     name: MyBlog
 
+  config:
+    import: Security.yml
+
   datasource:
     driver-class-name: org.mariadb.jdbc.Driver
     url: ENC(wLSmFBEGZiE2RlamlbgkACQjSueOeShyTp0aFUnHlyz0eDc/hTbHKMMBVqKEBpjA)
@@ -10,5 +13,5 @@ spring:
 
   jpa:
     hibernate:
-      ddl-auto: update
+      ddl-auto: create
     show-sql: true

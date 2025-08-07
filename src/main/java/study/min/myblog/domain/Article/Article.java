@@ -16,12 +16,12 @@ import study.min.myblog.global.BaseEntity;
 
 @Entity
 @Table(name="article")
-@Builder
-@AllArgsConstructor
 @NoArgsConstructor
+@AllArgsConstructor
 @Getter
 @Setter
 @ToString
+@Builder
 public class Article extends BaseEntity {
 
     @Column(name= "title", nullable = false)
@@ -29,4 +29,9 @@ public class Article extends BaseEntity {
 
     @Column(name="content", nullable = false)
     private String content;
+
+    public void update(String title, String content) {
+        this.title = title;
+        this.content = content;
+    }
 }
